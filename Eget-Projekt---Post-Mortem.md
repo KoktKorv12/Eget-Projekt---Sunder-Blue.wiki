@@ -1,6 +1,3 @@
-#Rapport, post-mortem
-Rapporten för det här arbetet ska vara i en post-mortem form. Fokus ligger på att identifiera dina erfarenheter av arbetet, de kan vara positiva eller negativa men du ska analysera hur du arbetar med dessa så att de kan undvikas eller upprepas. Du behöver alltså skriva mer än att X gick bra och Y gick dåligt. Rapporten ska innehålla följande delar.
-
 ## Eget Projekt
 ## Inledning
 Syftet med mitt arbete var att skapa en informativ samt reklamhemsida till min brorsas musik, mitt mål var en hemsida som var linkat till spotify samt att hemsidan skulle innehålla den information som söks om min bror och hans musik. Mitt arbetssätt var att först skissa hemsidan sedan stoppa in allt innehåll/information hemsidan och sedan styla uppifrån ner. Min inspiration till hemsidan fick jag ifrån att ha jobbat med min bror när det gäller musik.
