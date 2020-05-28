@@ -23,8 +23,4 @@ Den positiva erfarenheten jag fick av detta projekt var att jag har lärt mig me
 En av mina negativa erfarenheter var att jag glömde bort att göra mobile first så att jag gjorde min i webbplatsform först. Vilket som gjorde responsiviteten på hemsidan jättesvår att göra, men jag lyckades hyfsat bra med den ändå med det tog mycket arbete att fixa. Om jag inte hade lagt ner så mycket tid på det så hade jag nog hunnit klart med allt innehåll till min hemsida. Men nu har jag lärt mig att till nästa gång göra mobile first
 
 ## Sammanfattning
-* Här redovisar du dina slutsatser, erfarenheter och lärdomar. 
-* Reflektera över din produkt och dess/dina utvecklingsmöjligheter.
-* Vad kan vidareutvecklas och finns det utrymme att bygga vidare på projektet.
-
 Min slutsats är att jag tycker att detta projekt var hyfsat lyckat även om jag inte han klart, jag är ganska nöjd med det jag har gjort hittills. Det jag har lärt min är att följa min arbetsplanering korrekt och göra mobile first för att underlätta problem med hemsidan men även spara massa tid. Min produkt kan utvecklas genom att göra mobilversionen snyggare och faktiskt ha en funktionerlig hamburgare meny. Hemsidan saknar också innehåll. Det som kan vidareutvecklas är att göra en PWA eller att finslipa koden litegranna för ännu bättre struktur. Jag är nöjd med hemsidans nuvarande tillstånd, men jag hade kunnat disponera min tid bättre för en mer vidareutvecklad och komplett hemsida
